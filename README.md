@@ -6,6 +6,52 @@ AlumniMind is an intelligent AI knowledge assistant designed to eliminate instit
 
 "Eliminating knowledge gaps during leadership transitions and staff handovers, protecting academic continuity, and safeguarding student-led learning ecosystems."
 
+# Important Note
+This repository contains the exported solution files only.
+
+AlumniMind is built and runs exclusively on Microsoft Copilot Studio, as it was built for the Microsoft Agent Hackathon for Microsoft Student Ambassadors HK. It cannot be tested or run locally from these files alone. You can find a demonstration video in the repository.  
+
+To test or deploy this agent, you need:
+
+A Microsoft Copilot Studio license & access provided through the Microsoft Student Ambassador program for this agent. 
+
+# The Problem
+100% Role Turnover = 100% Knowledge Loss
+When student executives, deans, or teaching staff transition out, critical institutional knowledge walks out the door with them. New leaders spend weeks, sometimes months, rediscovering:
+
+Where are the policy documents?
+What decisions were made last semester?
+Why was that process changed?
+When are the upcoming deadlines?
+
+# The Solution
+AlumniMind bridges the knowledge gap by providing:
+
+FAQ & Policy Retrieval
+Instantly answers logistical questions about deadlines, regulations, and procedures sourced directly from indexed PolyU PDFs and SharePoint.
+Example: "When is the add/drop deadline for Sem 1?"
+
+Contextual Onboarding
+Delivers role-specific historical context to incoming leaders about what past executives handled and why decisions were made.
+Example: "What did the previous professor prioritize in Q2?"
+
+Scope-Filtered Responses
+A built-in PolyU-only topic filter ensures AlumniMind never goes off-script, politely declining off-topic queries.
+Example: "What is the weather today?" → "I'm designed to assist with PolyU-related queries only."
+
+# How It Works
+User Query – User asks a question in natural language
+
+Scope Filter – AlumniMind checks if the query is PolyU-related
+
+Off-topic → Politely declined
+
+On-topic → Continue
+
+Knowledge Search – Searches indexed SharePoint docs, FAQs, policies, and handover notes
+
+Curated Response – Delivers sourced answer with citations
+
 # Repository Structure
 Folder/File	Description
 
@@ -24,53 +70,6 @@ dvtablesearchs/	Search configurations and indexing settings for SharePoint conte
 customizations.xml	Customization settings and configuration overrides
 
 solution.xml	Solution manifest file that defines the overall package structure
-
-# Important Note
-This repository contains the exported solution files only.
-
-AlumniMind is built and runs exclusively on Microsoft Copilot Studio, as it was built for the Microsoft Agent Hackathon for Microsoft Student Ambassadors HK. It cannot be tested or run locally from these files alone. You can find a demonstration video in the repository instead. 
-
-To test or deploy this agent, you need:
-
-A Microsoft Copilot Studio license & access provided through the Microsoft Student Ambassador program for this agent. 
-
-# The Problem
-100% Role Turnover = 100% Knowledge Loss
-When student executives, deans, or teaching staff transition out, critical institutional knowledge walks out the door with them. New leaders spend weeks—sometimes months—rediscovering:
-
-Where are the policy documents?
-What decisions were made last semester?
-Why was that process changed?
-When are the upcoming deadlines?
-
-# The Solution
-AlumniMind bridges the knowledge gap by providing:
-
-FAQ & Policy Retrieval
-Instantly answers logistical questions about deadlines, regulations, and procedures—sourced directly from indexed PolyU PDFs and SharePoint.
-Example: "When is the add/drop deadline for Sem 1?"
-
-Contextual Onboarding
-Delivers role-specific historical context to incoming leaders—what past executives handled and why decisions were made.
-Example: "What did the previous professor prioritize in Q2?"
-
-Scope-Filtered Responses
-A built-in PolyU-only topic filter ensures AlumniMind never goes off-script, politely declining off-topic queries.
-Example: "What is the weather today?" → ❌ "I'm designed to assist with PolyU-related queries only."
-
-# How It Works
-User Query – User asks a question in natural language
-
-Scope Filter – AlumniMind checks if the query is PolyU-related
-
-Off-topic → Politely declined
-
-On-topic → Continue
-
-Knowledge Search – Searches indexed SharePoint docs, FAQs, policies, and handover notes
-
-Curated Response – Delivers sourced answer with citations
-
 
 # Responsible AI by Design
 Feature	Description
