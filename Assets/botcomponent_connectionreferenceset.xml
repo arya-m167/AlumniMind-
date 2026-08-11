@@ -1,0 +1,101 @@
+<botcomponent_connectionreferenceset>
+  <botcomponent_connectionreference botcomponentid.schemaname="crcce_AlumniMind.action.ExcelOnlineBusiness-Addarowintoatable" connectionreferenceid.connectionreferencelogicalname="crcce_AlumniMind.shared_excelonlinebusiness.a0c1338a00bc4ed0b8ba2e41cbedcf0a">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="crcce_AlumniMind.action.ExcelOnlineBusiness-Createtable" connectionreferenceid.connectionreferencelogicalname="crcce_AlumniMind.shared_excelonlinebusiness.a0c1338a00bc4ed0b8ba2e41cbedcf0a">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="crcce_AlumniMind.action.ExcelOnlineBusiness-Gettables" connectionreferenceid.connectionreferencelogicalname="crcce_AlumniMind.shared_excelonlinebusiness.a0c1338a00bc4ed0b8ba2e41cbedcf0a">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="crcce_AlumniMind.action.ExcelOnlineBusiness-Getworksheets" connectionreferenceid.connectionreferencelogicalname="crcce_AlumniMind.shared_excelonlinebusiness.a0c1338a00bc4ed0b8ba2e41cbedcf0a">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="crcce_AlumniMind.action.ExcelOnlineBusiness-Listallcommentspresentinaworkbook" connectionreferenceid.connectionreferencelogicalname="crcce_AlumniMind.shared_excelonlinebusiness.a0c1338a00bc4ed0b8ba2e41cbedcf0a">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="crcce_AlumniMind.action.ExcelOnlineBusiness-Listrowspresentinatable" connectionreferenceid.connectionreferencelogicalname="crcce_AlumniMind.shared_excelonlinebusiness.a0c1338a00bc4ed0b8ba2e41cbedcf0a">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="crcce_AlumniMind.action.Office365Outlook-CreateeventV4" connectionreferenceid.connectionreferencelogicalname="crcce_AlumniMind.shared_office365.a58b8963e5e44951998f8f59c4c0d503">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="crcce_AlumniMind.action.Office365Outlook-Draftanemailmessage" connectionreferenceid.connectionreferencelogicalname="crcce_AlumniMind.shared_office365.a58b8963e5e44951998f8f59c4c0d503">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="crcce_AlumniMind.action.Office365Outlook-GetcalendarsV2" connectionreferenceid.connectionreferencelogicalname="crcce_AlumniMind.shared_office365.a58b8963e5e44951998f8f59c4c0d503">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="crcce_AlumniMind.action.Office365Outlook-SendaDraftmessage" connectionreferenceid.connectionreferencelogicalname="crcce_AlumniMind.shared_office365.a58b8963e5e44951998f8f59c4c0d503">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="crcce_AlumniMind.action.Office365Outlook-SendanemailV2" connectionreferenceid.connectionreferencelogicalname="crcce_AlumniMind.shared_office365.a58b8963e5e44951998f8f59c4c0d503">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="crcce_AlumniMind.action.Office365Outlook-UpdateeventV4" connectionreferenceid.connectionreferencelogicalname="crcce_AlumniMind.shared_office365.a58b8963e5e44951998f8f59c4c0d503">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="crcce_AlumniMind.action.Office365Outlook-UpdatesanemailDraftmessage" connectionreferenceid.connectionreferencelogicalname="crcce_AlumniMind.shared_office365.a58b8963e5e44951998f8f59c4c0d503">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="crcce_AlumniMind.action.Office365Users-Getrelevantpeople" connectionreferenceid.connectionreferencelogicalname="crcce_AlumniMind.shared_office365users.da9ccb7827f048038a99a6a606d9fa26">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="crcce_AlumniMind.action.Planner-Addassigneestoatask" connectionreferenceid.connectionreferencelogicalname="crcce_AlumniMind.shared_planner.081ff659d62e49bbb53c4b8a510b4fcf">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="crcce_AlumniMind.action.Planner-Createabucket" connectionreferenceid.connectionreferencelogicalname="crcce_AlumniMind.shared_planner.081ff659d62e49bbb53c4b8a510b4fcf">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="crcce_AlumniMind.action.Planner-Createatask" connectionreferenceid.connectionreferencelogicalname="crcce_AlumniMind.shared_planner.081ff659d62e49bbb53c4b8a510b4fcf">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="crcce_AlumniMind.action.Planner-Getatask" connectionreferenceid.connectionreferencelogicalname="crcce_AlumniMind.shared_planner.081ff659d62e49bbb53c4b8a510b4fcf">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="crcce_AlumniMind.action.Planner-Getplandetails" connectionreferenceid.connectionreferencelogicalname="crcce_AlumniMind.shared_planner.081ff659d62e49bbb53c4b8a510b4fcf">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="crcce_AlumniMind.action.Planner-Gettaskdetails" connectionreferenceid.connectionreferencelogicalname="crcce_AlumniMind.shared_planner.081ff659d62e49bbb53c4b8a510b4fcf">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="crcce_AlumniMind.action.Planner-Listbuckets" connectionreferenceid.connectionreferencelogicalname="crcce_AlumniMind.shared_planner.081ff659d62e49bbb53c4b8a510b4fcf">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="crcce_AlumniMind.action.Planner-Listmytasks" connectionreferenceid.connectionreferencelogicalname="crcce_AlumniMind.shared_planner.081ff659d62e49bbb53c4b8a510b4fcf">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="crcce_AlumniMind.action.Planner-Listtasks" connectionreferenceid.connectionreferencelogicalname="crcce_AlumniMind.shared_planner.081ff659d62e49bbb53c4b8a510b4fcf">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="crcce_AlumniMind.action.Planner-UpdateataskV2" connectionreferenceid.connectionreferencelogicalname="crcce_AlumniMind.shared_planner.081ff659d62e49bbb53c4b8a510b4fcf">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="crcce_AlumniMind.action.Planner-Updatetaskdetails" connectionreferenceid.connectionreferencelogicalname="crcce_AlumniMind.shared_planner.081ff659d62e49bbb53c4b8a510b4fcf">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="crcce_AlumniMind.action.SharePoint-Createfile" connectionreferenceid.connectionreferencelogicalname="crcce_AlumniMind.shared_sharepointonline.288951bfb32c4bc59ac035ea9e5a345b">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="crcce_AlumniMind.action.SharePoint-Createsharinglinkforafileorfolder" connectionreferenceid.connectionreferencelogicalname="crcce_AlumniMind.shared_sharepointonline.288951bfb32c4bc59ac035ea9e5a345b">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="crcce_AlumniMind.action.SharePoint-Getfilecontent" connectionreferenceid.connectionreferencelogicalname="crcce_AlumniMind.shared_sharepointonline.288951bfb32c4bc59ac035ea9e5a345b">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="crcce_AlumniMind.action.WordOnlineBusiness-ConvertWordDocumenttoPDF" connectionreferenceid.connectionreferencelogicalname="crcce_AlumniMind.shared_wordonlinebusiness.f814e59a1227415cb8c873ae916d6178">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="crcce_AlumniMind.action.WordOnlineBusiness-CreateaMicrosoftWorddocumentwiththegivencontent" connectionreferenceid.connectionreferencelogicalname="crcce_AlumniMind.shared_wordonlinebusiness.f814e59a1227415cb8c873ae916d6178">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="crcce_AlumniMind.action.WordOnlineBusiness-PopulateaMicrosoftWordtemplate" connectionreferenceid.connectionreferencelogicalname="crcce_AlumniMind.shared_wordonlinebusiness.f814e59a1227415cb8c873ae916d6178">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="crcce_AlumniMind.topic.WorkIQCopilotPreview" connectionreferenceid.connectionreferencelogicalname="crcce_AlumniMind.shared_a365copilotchatmcp.shared-a365copilotch-b7b44ce2-d42a-44c1-bb9f-edb3d206042c">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="crcce_AlumniMind.topic.WorkIQUserPreview" connectionreferenceid.connectionreferencelogicalname="crcce_AlumniMind.shared_a365memcp.shared-a365memcp-84e58abb-c1f4-465b-bbfb-76dbecd59f71">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+</botcomponent_connectionreferenceset>

@@ -1,0 +1,29 @@
+<dvtablesearch dvtablesearchid="621bda20-b640-464d-9bf3-83cff256607a">
+  <connectionreference>
+    <connectionreferencelogicalname>crcce_AlumniMind.cr.nGVwYVcO</connectionreferencelogicalname>
+  </connectionreference>
+  <iscustomizable>0</iscustomizable>
+  <knowledgeconfig>{
+  "$kind": "IngestionBasedGraphSearchConfiguration",
+  "driveItems": [
+    {
+      "$kind": "GraphDriveItemSyncDetails",
+      "displayName": "HKCC_Freshman_Guide_en.pdf",
+      "webUrl": "https://m365cpi81240444-my.sharepoint.com/personal/hadarc_m365cpi81240444_onmicrosoft_com/Documents/a/OneDrive_1_6-16-2026/OneDrive_2_6-16-2026/HKCC_Freshman_Guide_en.pdf",
+      "driveId": "",
+      "itemId": "01XTSK5ZH5JIP4JVIIVFD3RSHRN47QQ4EQ",
+      "sharepointIds": {
+        "$kind": "SharepointIds",
+        "webId": "2240c936-048e-4543-aa22-9bbbc9c63edd",
+        "listId": "2c14780f-8132-4993-89f7-b6daaa62ff3a",
+        "siteId": "0c48c3b4-3560-405f-8b74-0f4e9d97217f",
+        "siteUrl": "https://m365cpi81240444-my.sharepoint.com/personal/hadarc_m365cpi81240444_onmicrosoft_com"
+      }
+    }
+  ]
+}</knowledgeconfig>
+  <name>HKCC_Freshman_Guide_enpdf_aPHxmLFNX2k5U4BbGTUrb</name>
+  <searchtype>1</searchtype>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</dvtablesearch>

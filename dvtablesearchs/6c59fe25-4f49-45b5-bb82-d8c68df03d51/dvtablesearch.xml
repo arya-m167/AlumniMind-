@@ -1,0 +1,29 @@
+<dvtablesearch dvtablesearchid="6c59fe25-4f49-45b5-bb82-d8c68df03d51">
+  <connectionreference>
+    <connectionreferencelogicalname>crcce_AlumniMind.cr.5wuM4HoT</connectionreferencelogicalname>
+  </connectionreference>
+  <iscustomizable>0</iscustomizable>
+  <knowledgeconfig>{
+  "$kind": "IngestionBasedGraphSearchConfiguration",
+  "driveItems": [
+    {
+      "$kind": "GraphDriveItemSyncDetails",
+      "displayName": "Pre-departureNotes-RPg-2025-26.pdf",
+      "webUrl": "https://m365cpi81240444-my.sharepoint.com/personal/hadarc_m365cpi81240444_onmicrosoft_com/Documents/a/OneDrive_1_6-16-2026/OneDrive_2_6-16-2026/Pre-departureNotes-RPg-2025-26.pdf",
+      "driveId": "",
+      "itemId": "01XTSK5ZB46AL3UJ4MDRHYQKOBK3L6S4W5",
+      "sharepointIds": {
+        "$kind": "SharepointIds",
+        "webId": "2240c936-048e-4543-aa22-9bbbc9c63edd",
+        "listId": "2c14780f-8132-4993-89f7-b6daaa62ff3a",
+        "siteId": "0c48c3b4-3560-405f-8b74-0f4e9d97217f",
+        "siteUrl": "https://m365cpi81240444-my.sharepoint.com/personal/hadarc_m365cpi81240444_onmicrosoft_com"
+      }
+    }
+  ]
+}</knowledgeconfig>
+  <name>PredepartureNotesRPg202526pdf_nP4tRHdNhz8DhSXA_ej3n</name>
+  <searchtype>1</searchtype>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</dvtablesearch>

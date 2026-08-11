@@ -1,0 +1,29 @@
+<dvtablesearch dvtablesearchid="d59b1b6d-46fe-4be3-996e-43456fea97b2">
+  <connectionreference>
+    <connectionreferencelogicalname>crcce_AlumniMind.cr.Lyshe348</connectionreferencelogicalname>
+  </connectionreference>
+  <iscustomizable>0</iscustomizable>
+  <knowledgeconfig>{
+  "$kind": "IngestionBasedGraphSearchConfiguration",
+  "driveItems": [
+    {
+      "$kind": "GraphDriveItemSyncDetails",
+      "displayName": "Student-led Activity Arrangements during Bad Weather.pdf",
+      "webUrl": "https://m365cpi81240444-my.sharepoint.com/personal/hadarc_m365cpi81240444_onmicrosoft_com/Documents/a/OneDrive_1_6-16-2026/OneDrive_2_6-16-2026/Student-led%20Activity%20Arrangements%20during%20Bad%20Weather.pdf",
+      "driveId": "",
+      "itemId": "01XTSK5ZEVGOOOIKGK5ZBJ44UKZCIKSMSL",
+      "sharepointIds": {
+        "$kind": "SharepointIds",
+        "webId": "2240c936-048e-4543-aa22-9bbbc9c63edd",
+        "listId": "2c14780f-8132-4993-89f7-b6daaa62ff3a",
+        "siteId": "0c48c3b4-3560-405f-8b74-0f4e9d97217f",
+        "siteUrl": "https://m365cpi81240444-my.sharepoint.com/personal/hadarc_m365cpi81240444_onmicrosoft_com"
+      }
+    }
+  ]
+}</knowledgeconfig>
+  <name>StudentledActivityArrangementsduringBadWeatherpdf_qpvY9mFYNcPsGtSb_NHYb</name>
+  <searchtype>1</searchtype>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</dvtablesearch>

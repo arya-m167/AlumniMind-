@@ -1,0 +1,29 @@
+<dvtablesearch dvtablesearchid="9e29debc-d907-4ffc-b600-90ba1e5dcd0f">
+  <connectionreference>
+    <connectionreferencelogicalname>crcce_AlumniMind.cr.qRrqtoLH</connectionreferencelogicalname>
+  </connectionreference>
+  <iscustomizable>0</iscustomizable>
+  <knowledgeconfig>{
+  "$kind": "IngestionBasedGraphSearchConfiguration",
+  "driveItems": [
+    {
+      "$kind": "GraphDriveItemSyncDetails",
+      "displayName": "TFinformation.pdf",
+      "webUrl": "https://m365cpi81240444-my.sharepoint.com/personal/hadarc_m365cpi81240444_onmicrosoft_com/Documents/a/OneDrive_1_6-16-2026/OneDrive_2_6-16-2026/TFinformation.pdf",
+      "driveId": "",
+      "itemId": "01XTSK5ZDF34XNQHVVIBG3YLNZ6M3RCBNG",
+      "sharepointIds": {
+        "$kind": "SharepointIds",
+        "webId": "2240c936-048e-4543-aa22-9bbbc9c63edd",
+        "listId": "2c14780f-8132-4993-89f7-b6daaa62ff3a",
+        "siteId": "0c48c3b4-3560-405f-8b74-0f4e9d97217f",
+        "siteUrl": "https://m365cpi81240444-my.sharepoint.com/personal/hadarc_m365cpi81240444_onmicrosoft_com"
+      }
+    }
+  ]
+}</knowledgeconfig>
+  <name>TFinformationpdf_ZgFzhqvwoP7uTlej8r2N8</name>
+  <searchtype>1</searchtype>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</dvtablesearch>
